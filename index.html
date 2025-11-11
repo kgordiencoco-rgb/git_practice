@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+         <meta charset="UTF-8" />
+         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Movie Catalog</title>
+         <link rel="stylesheet" href="styles.css" />
+         <script src="script.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <h1>Movie Catalog</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+        
+        <main>
+            <section id="movie-section ">
+                <h2>Top Movies</h2>
+                <button  id="sortBtn">Sort by Rating</button>
+
+                <div id="movieList">
+                    <!-- Movie items will be dynamically inserted here -->
+                    <article class="movie-card" data-rating="8.7"></article> 
+                    <img src="./assets/img/Dune2.jpg" alt="Dune 2" />
+                        <h3>Dune: Part Two</h3>
+                        <p>Genre: Sci-Fi</p>
+                        <p>Rating:  8.7</p>
+                    </article>
+                </div>      
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Movie Catalog | All rights reserved.</p>
+        </footer>
+    </body>
+</html>
